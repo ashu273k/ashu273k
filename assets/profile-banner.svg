@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="338" viewBox="0 0 1200 338" role="img" aria-labelledby="title description">
+  <title id="title">Aashu Kumar — backend developer and AI builder</title>
+  <desc id="description">A colorful neo-brutalist developer banner in lime, orange, lavender and dark ink.</desc>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#fff" opacity=".14"/></pattern>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#18171a" stroke-opacity=".13" stroke-width="1"/></pattern>
+  </defs>
+  <rect x="3" y="3" width="1194" height="332" rx="18" fill="#18171a"/>
+  <rect x="15" y="15" width="1170" height="308" rx="12" fill="#f6f4ed"/>
+  <path d="M26 15H1174Q1185 15 1185 27V52H15V27Q15 15 26 15Z" fill="#c9b5fd"/>
+  <path d="M15 52H1185" stroke="#18171a" stroke-width="4"/>
+  <g font-family="monospace" fill="#18171a" font-size="15" font-weight="700" letter-spacing="1.5">
+    <text x="36" y="39">ASHU273K  /  DEVELOPER PROFILE</text>
+    <text x="1164" y="39" text-anchor="end">BENGALURU, INDIA</text>
+  </g>
+  <rect x="16" y="54" width="1168" height="268" fill="url(#grid)" rx="10"/>
+  <g transform="translate(38 79)">
+    <rect width="613" height="160" fill="#18171a" rx="8"/>
+    <rect x="-5" y="-6" width="613" height="160" rx="8" fill="#dcfa51" stroke="#18171a" stroke-width="3"/>
+    <text x="13" y="64" font-family="Arial Black,Arial,sans-serif" font-size="74" font-weight="900" letter-spacing="-4" fill="#18171a">AASHU</text>
+    <text x="13" y="136" font-family="Arial Black,Arial,sans-serif" font-size="74" font-weight="900" letter-spacing="-4" fill="#18171a">KUMAR<tspan fill="#ff6846">.</tspan></text>
+  </g>
+  <g transform="translate(760 77) rotate(5 180 107)">
+    <rect x="6" y="6" width="342" height="205" rx="10" fill="#18171a"/>
+    <rect width="342" height="205" rx="10" fill="#ff6846" stroke="#18171a" stroke-width="3"/>
+    <rect x="13" y="14" width="316" height="135" rx="4" fill="#18171a"/>
+    <rect x="13" y="14" width="316" height="135" rx="4" fill="url(#dots)"/>
+    <g fill="#dcfa51" font-family="monospace" font-weight="800" font-size="77" letter-spacing="-8">
+      <text x="28" y="101">AK<tspan fill="#c9b5fd">/&gt;</tspan></text>
+    </g>
+    <path d="M13 162H329" stroke="#18171a" stroke-width="3"/>
+    <text x="16" y="188" font-family="monospace" font-size="15" font-weight="800" fill="#18171a">BACKEND  /  AI  /  SYSTEMS</text>
+  </g>
+  <g transform="translate(1066 45)">
+    <circle cx="45" cy="45" r="44" fill="#18171a"/>
+    <circle cx="41" cy="41" r="43" fill="#ffa7d8" stroke="#18171a" stroke-width="3"/>
+    <path d="M41 13V69M13 41H69M21 21L61 61M61 21L21 61" stroke="#18171a" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#18171a" font-weight="700">
+    <text x="39" y="273" font-size="24" letter-spacing="-.7">Computer science. Software engineering. Curious by default.</text>
+    <text x="39" y="302" font-size="17">ashu273k.me</text>
+  </g>
+  <circle cx="194" cy="296" r="5" fill="#ff6846"/>
+  <text x="210" y="302" font-family="monospace" font-size="14" font-weight="700" fill="#18171a">OPEN TO SWE INTERNSHIPS</text>
+</svg>

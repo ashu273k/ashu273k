@@ -1,107 +1,102 @@
-<!-- ────────────────────────────── ✦ ────────────────────────────── -->
-<h1 align="center">✨ Hey there, I'm Aashu Kumar 👋</h1>
-
-## 💖 Sponsors
-
-If you like my work, consider sponsoring me:  
-❤️ [Click here](https://github.com/sponsors/ashu273k)
-
-
+<!-- Aashu Kumar | GitHub profile -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6E57E0&center=true&vCenter=true&width=480&lines=Full+Stack+Developer;Machine+Learning+Explorer;Open+Source+Contributor;Creative+Problem+Solver" alt="Typing SVG" />
-</p>
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=ashu273k\&label=Profile%20Views\&color=green\&style=flat)
-
-## 💫 About Me  
-```yaml
-Name: Aashu Kumar
-Role: Computer Science Student | Full Stack Developer | ML Enthusiast
-Current Focus:
-  - Deep dive into Machine Learning & Spring Boot
-  - Strengthen problem-solving with DSA
-  - Contribute to impactful Open Source projects 
-Learning Style: "Learn by building projects"
-Interests: ["AI-driven apps", "3D web experiences", "System Design", "Creative tech"]
-Goal: "To build technology that helps, inspires, and earns self-sufficiency"
-Long-term vision: "create tools that make learning and problem-solving fun."  
-```
-
----
-
-## 🧠 My Philosophy  
-
-> "I don’t just write code — I design systems, craft experiences, and tell stories through pixels and logic."
-
----
-
-## 🏅 Holopin Board  
-
-<p align="center">
-  <a href="https://holopin.io/@ashu273k">
-    <img src="https://holopin.me/ashu273k" alt="@ashu273k's Holopin board" width="700"/>
+  <a href="https://ashu273k.me/">
+    <img src="assets/profile-banner.svg" width="100%" alt="Aashu Kumar — Backend developer, AI builder, Computer Science student in Bengaluru"/>
   </a>
 </p>
 
----
-
-## 🧰 Tech Stack  
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,react,nodejs,express,mongodb,html,css,js,git,github,vscode,linux,figma" height="45"/>
+  <strong>CS @ BITS Pilani &amp; Scaler School of Technology</strong><br/>
+  Backend developer · Building AI-powered products · Learning by building
 </p>
 
----
-## 🧮 My LeetCode Progress
-<p align="center"> <a href="https://leetcode.com/u/aashu273k/"> <img src="https://leetcard.jacoblin.cool/aashu273k?ext=heatmap&theme=dark&font=Baloo%202&border=0&radius=12" alt="LeetCode Stats"/> </a> </p>
-
----
-
-## 🌱 Current Focus  
-
-- 🔭 Exploring **Machine Learning**, **Spring Boot**, and **Open Source**  
-- 💻 Building projects that combine creativity and logic  
-- 🧩 Strengthening problem-solving via **LeetCode & DSA**  
-- ☕ Learning **design thinking** and human-centered software development  
-
----
-
-## 🌐 Connect with Me  
-
 <p align="center">
-  <a href="https://linkedin.com/in/aashu273k" target="_blank" >
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-  </a>
-  <a href="https://github.com/ashu273k" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" height="40"/>
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ashu9472.as@gmail.com" target="_blank">
-  <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Gmail"/>
-  </a>
-
-   <a href="https://leetcode.com/u/aashu273k/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" height="40" alt="LeetCode"/>
-  </a>
-  <a href="https://www.instagram.com/ashu_273k/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" height="40" alt="Instagram"/>
-  </a>
-
+  <a href="https://ashu273k.me/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ashu273k.me-DCFA51?style=for-the-badge&amp;logo=githubpages&amp;logoColor=18171A&amp;labelColor=18171A"/></a>
+  <a href="https://linkedin.com/in/aashu273k/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-C9B5FD?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=18171A"/></a>
+  <a href="https://leetcode.com/u/aashu273k/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-Practice-FF6846?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white&amp;labelColor=18171A"/></a>
+  <a href="mailto:ashu9472.as@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-FFA7D8?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=18171A"/></a>
 </p>
 
----
+## ✳️ Hey, I'm Aashu
 
-## 🐍 GitHub Activity Snake  
+I'm a Computer Science student from Bengaluru who enjoys figuring out how software works under the hood. I build backend systems, real-time applications, and AI-powered tools, while sharpening my problem-solving in Java.
+
+- 🔧 **Building:** REST APIs, full-stack products, developer tools and concurrent systems.
+- 🧠 **Learning:** data structures, operating systems, databases, system design and applied AI.
+- 🌱 **Exploring:** open-source contribution and practical software engineering.
+- 💼 **Open to:** software engineering internships and meaningful collaborations.
+
+Previously: AI Engineer at **Outlier** (Nov 2024 – Jan 2025).
+
+## ⚡ Selected projects
+
+| Project | What I built | Tools & technologies |
+| :--- | :--- | :--- |
+| [**Scory**](https://github.com/ashu273k/Scory) | Real-time sports scoring with WebSocket updates and role-based access. | React, Node.js, MongoDB, WebSockets |
+| [**E-commerce Backend**](https://github.com/ashu273k/E-Commerece) | REST APIs for products, carts, orders and users, secured with JWT. | Java, Spring Boot, MySQL, Hibernate |
+| [**CLI Coding Agent**](https://github.com/ashu273k/Building-my-own-Claude-Code) | An AI coding agent that reads files, writes code and executes shell commands. | AI agents, CLI, Bash |
+| [**Movie Recommender**](https://github.com/ashu273k/Movie-Recommender) | Content-based movie recommendations using TF-IDF and cosine similarity. | Python, scikit-learn, Streamlit |
+| [**Multi-threaded HTTP Server**](https://github.com/ashu273k/Multi-threaded-HTTP-server) | Concurrent HTTP/1.1 server with thread pooling, connection reuse and back-pressure. | Python, networking, concurrency |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ashu273k/ashu273k/output/github-contribution-grid-snake.svg" alt="snake animation" />
+  <a href="https://ashu273k.me/"><strong>Explore my portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/ashu273k?tab=repositories"><strong>Browse all repositories</strong></a>
 </p>
+
+## 🧰 My toolkit
+
+<details open>
+  <summary><strong>Languages &amp; backend</strong></summary>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=java,python,js,spring,nodejs,express" alt="Java, Python, JavaScript, Spring Boot, Node.js, Express" height="48"/>
+</details>
+
+<details open>
+  <summary><strong>Frontend &amp; data</strong></summary>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,mysql,mongodb" alt="React, Next.js, HTML, CSS, MySQL, MongoDB" height="48"/>
+</details>
+
+<details open>
+  <summary><strong>DevOps &amp; developer tools</strong></summary>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,terraform,vscode,postman,figma" alt="Git, GitHub, GitHub Actions, Linux, Terraform, VS Code, Postman, Figma" height="48"/>
+</details>
+
+## 🧩 Problem solving
+
+<p align="center">
+  <a href="https://leetcode.com/u/aashu273k/">
+    <img src="https://leetcard.jacoblin.cool/aashu273k?ext=heatmap&amp;theme=dark&amp;font=Baloo%202&amp;border=0&amp;radius=12" alt="Aashu Kumar's LeetCode statistics and practice heatmap"/>
+  </a>
+</p>
+
+<p align="center"><a href="https://leetcode.com/u/aashu273k/">My LeetCode profile</a> · <a href="https://github.com/ashu273k/Data-Structure-and-Algorithm">DSA repository</a></p>
+
+## 🐍 Contributions in motion
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashu273k/ashu273k/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ashu273k/ashu273k/output/github-contribution-grid-snake.svg"/>
+    <img alt="Animated GitHub contribution grid" src="https://raw.githubusercontent.com/ashu273k/ashu273k/output/github-contribution-grid-snake.svg" width="100%"/>
+  </picture>
+</p>
+
+<details>
+  <summary><strong>🏅 Holopin badges</strong></summary>
+  <br/>
+  <p align="center">
+    <a href="https://holopin.io/@ashu273k"><img src="https://holopin.me/ashu273k" alt="Aashu Kumar's Holopin badge collection" width="700"/></a>
+  </p>
+</details>
 
 ---
 
 <p align="center">
-  <em>💫 “Code. Design. Innovate. Repeat.” 💫</em>
+  <strong>Stay curious. Keep building.</strong><br/>
+  <a href="https://ashu273k.me/">Website</a> ·
+  <a href="https://linkedin.com/in/aashu273k/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/ashu_273k/">Instagram</a> ·
+  <a href="https://github.com/sponsors/ashu273k">Sponsor my work</a>
 </p>
-
-<!-- ────────────────────────────── ✦ ────────────────────────────── -->
